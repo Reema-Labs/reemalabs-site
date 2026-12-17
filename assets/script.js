@@ -5,9 +5,9 @@
    automaattisesti kaikille sivuille (suomi ja englanti).
    ========================================================= */
 const LINKS = {
-  itch: "https://itch.io",           // VAIHDA: Shiba Blockin itch.io-sivu
-  tiktok: "https://www.tiktok.com",  // VAIHDA: TikTok-tilisi
-  youtube: "https://www.youtube.com" // VAIHDA: YouTube-kanavasi
+  itch: "https://reemalabs.itch.io/shibablock",           // VAIHDA: Shiba Blockin itch.io-sivu
+  tiktok: "https://www.tiktok.com/@shiba.block",  // VAIHDA: TikTok-tilisi
+  youtube: "https://www.youtube.com/channel/UC42KjBzoiY_Em9g4e_t380A" // VAIHDA: YouTube-kanavasi
 };
 
 /* Täytä linkit */
